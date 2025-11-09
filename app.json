@@ -24,6 +24,14 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "scheme": "myapp",
+    "extra": {
+      "supabaseUrl": "https://<YOUR-PROJECT-REF>.supabase.co",
+      "supabaseAnonKey": "<YOUR-ANON-KEY>"
+    },
+    "plugins": [
+      "expo-web-browser"
+    ]
   }
 }
